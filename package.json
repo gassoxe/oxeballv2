@@ -1,0 +1,23 @@
+{
+  "name": "oxeball-v2",
+  "version": "2.0.0",
+  "description": "OXE BALL \u2014 Crypto Plinko Game with Full Auth System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "game",
+    "plinko",
+    "crypto",
+    "bnb",
+    "oxe"
+  ],
+  "author": "OXE BALL",
+  "license": "MIT",
+  "dependencies": {}
+}
